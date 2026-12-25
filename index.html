@@ -147,7 +147,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 #cd .cl{position:absolute;left:50%;top:-13px;width:30px;height:30px;margin-left:-15px;border-radius:9px;background:linear-gradient(#5b5b58,#232322);z-index:2}
 #ci{position:absolute;inset:0;background:#fff;border-radius:22px;box-shadow:0 0 0 1px #0000001a,0 26px 50px #0000003b;padding:30px 14px 14px;display:flex;flex-direction:column}
 #ci::before{content:"";position:absolute;top:11px;left:50%;width:52px;height:9px;margin-left:-26px;border-radius:9px;background:#dcdcd7}
-#cp{height:158px;border-radius:14px;overflow:hidden;position:relative;transition:background-color .3s}#cp img{position:absolute;left:50%;bottom:-34px;width:196px;max-width:none;height:auto;transform:translateX(-50%);pointer-events:none}
+#cp{height:158px;border-radius:14px;overflow:hidden;position:relative;transition:background-color .3s}#cp img{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}
 #ci b{font-size:22px;line-height:1.1;letter-spacing:-.02em;margin:12px 2px 3px}#cr{margin:0 2px;min-height:2.7em;color:#444}#cb{margin-top:auto;display:flex;align-items:flex-end;justify-content:space-between;gap:10px;padding:0 2px;font-weight:700}
 #cb i{display:flex;align-items:center;gap:2px;height:26px}#cb i u{width:3px;border-radius:3px;background:#111}
 #ci.fl{animation:fp .5s ease-in-out}@keyframes fp{50%{transform:rotateY(90deg)}}
@@ -166,7 +166,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <div class="role"><h4>Operation Manager</h4><span class="t">Mar 2024 to Sep 2024</span><ul><li>Managed office operations, staff coordination, budgets and process improvements.</li></ul></div>
 <div class="role"><h4>Client Service Manager</h4><span class="t">Dec 2021 to Feb 2024</span><ul><li>Managed client relationships, improved customer satisfaction and supported campaign delivery.</li></ul></div></div></div>
 <div class="up job"><h3>Team Pritom</h3><div class="role"><h4>Talent Manager</h4><span class="t">Jan 2022 to Sep 2024</span><ul><li>Managed talent relationships, communication and development initiatives.</li></ul></div></div>
-</div><div id="bd"><svg aria-hidden="true"><path id="sh" stroke="#0000002e" stroke-width="19" transform="translate(5 7)"/><path id="st" stroke-width="18"/><text dy="4"><textPath href="#st" startOffset="8">Nahid Sarwar &#160; Nahid Sarwar &#160; Nahid Sarwar &#160; Nahid Sarwar &#160; Nahid Sarwar</textPath></text></svg><button id="cd" type="button" aria-label="Work badge. Press to see the next job"><span class="cl"></span><span id="ci"><span id="cp"><img src="nahid.webp" width="1033" height="1051" alt="" draggable="false"></span><b id="cc"></b><span id="cr"></span><span id="cb"><span id="cy"></span><i aria-hidden="true"></i></span></span></button><p id="hint">Grab it and swing, or tap for the next job</p></div></div>
+</div><div id="bd"><svg aria-hidden="true"><path id="sh" stroke="#0000002e" stroke-width="19" transform="translate(5 7)"/><path id="st" stroke-width="18"/><text dy="4"><textPath href="#st" startOffset="8">Nahid Sarwar &#160; Nahid Sarwar &#160; Nahid Sarwar &#160; Nahid Sarwar &#160; Nahid Sarwar</textPath></text></svg><button id="cd" type="button" aria-label="Work badge. Press to see the next job"><span class="cl"></span><span id="ci"><span id="cp"><img src="badge-riseup.jpg" width="612" height="474" alt="" draggable="false"></span><b id="cc"></b><span id="cr"></span><span id="cb"><span id="cy"></span><i aria-hidden="true"></i></span></span></button><p id="hint">Grab it and swing, or tap for the next job</p></div></div>
 </div></section>
 
 <style>
@@ -180,15 +180,26 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 </div></section>
 
 <style>
-.ct{background:#111;color:#fff;position:relative;overflow:clip}.wv{display:flex;align-items:center;gap:clamp(3px,.6vw,8px);height:clamp(90px,14vw,180px);margin-top:clamp(36px,5vw,64px)}.ct .btn{background:#fff;border-color:#fff;color:#111}.ct .btn.o{background:none;color:#fff}.ct .btn:hover{background:var(--m);border-color:var(--m);color:#111}.wv i{flex:1;height:100%;border-radius:99px;background:var(--wc,#fff);transform:scaleY(var(--h));transition:transform .18s}.ct h2{font-size:clamp(40px,7.4vw,92px);letter-spacing:-.03em;line-height:.95;max-width:11em}
+.ct{background:#111;color:#fff;position:relative;overflow:clip}.ct .btn{background:#fff;border-color:#fff;color:#111}.ct .btn.o{background:none;color:#fff}.ct .btn:hover{background:var(--m);border-color:var(--m);color:#111}.ct h2{font-size:clamp(40px,5.6vw,92px);letter-spacing:-.03em;line-height:.95;max-width:11em}
+.ct .in{position:relative}.cg{display:grid;gap:clamp(36px,5vw,80px);align-items:center}@media(min-width:960px){.cg{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}}
+.ask{background:#1e1e1d;border-radius:24px;padding:clamp(20px,2.4vw,34px)}.ask h3{font-size:clamp(23px,2vw,30px);letter-spacing:-.02em;line-height:1.15;margin:0 0 16px}.pk{display:flex;flex-wrap:wrap;gap:10px}
+.pk button{min-height:46px;padding:0 18px;border-radius:12px;border:2px solid #ffffff4d;background:none;color:#fff;font:700 16px/1 "DM Sans",system-ui,sans-serif;cursor:pointer;transition:background-color .2s,color .2s,border-color .2s}.pk button:hover{border-color:#fff}.pk button[aria-pressed=true]{background:var(--b);border-color:var(--b);color:#111}
+#msg{background:#fff;color:#111;border-radius:16px 16px 16px 4px;padding:18px 20px;margin:20px 0;font-size:17px;line-height:1.5;min-height:8.6em;white-space:pre-line}#msg mark{background:var(--b);color:inherit;border-radius:5px;padding:1px 5px;box-decoration-break:clone;-webkit-box-decoration-break:clone}#msg.pop{animation:pop .28s ease-out}@keyframes pop{from{transform:translateY(6px)}}
+.calm #msg.pop{animation:none}
 .mail{display:inline-block;font-weight:700;font-size:clamp(21px,3.4vw,38px);letter-spacing:-.025em;margin:clamp(28px,4vw,48px) 0 20px;text-underline-offset:6px;text-decoration-thickness:2px;overflow-wrap:anywhere}
 .ft{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:clamp(36px,5vw,64px);border-top:1px solid #ffffff47;padding-top:14px}.ft>*{display:flex;align-items:center;min-height:44px}.ft span{margin-right:auto}
 </style>
 <footer class="band ct" id="contact" style="padding-bottom:28px"><div class="in">
+<div class="cg"><div>
 <h2>Have a brand that needs a voice?</h2>
 <a class="mail" href="mailto:nsarwar221@gmail.com" id="mail">nsarwar221@gmail.com</a>
 <div class="acts"><button class="btn" id="copy" type="button">Copy email address</button><a class="btn o" href="https://www.linkedin.com/in/nahidsarwar/">Message me on LinkedIn</a></div>
-<div class="wv" id="wv" aria-hidden="true"></div>
+</div>
+<div class="ask"><h3 id="aq">What do you need help with?</h3>
+<div class="pk" role="group" aria-labelledby="aq"><button type="button" aria-pressed="true" style="--b:var(--m)" data-t="our brand voice">Brand voice</button><button type="button" aria-pressed="false" style="--b:var(--l)" data-t="content">Content</button><button type="button" aria-pressed="false" style="--b:var(--p)" data-t="an on-camera presenter">A presenter</button><button type="button" aria-pressed="false" style="--b:var(--m)" data-t="social media">Social media</button></div>
+<p id="msg" aria-live="polite"></p>
+<div class="acts"><a class="btn" id="send" href="mailto:nsarwar221@gmail.com">Send to Nahid</a><button class="btn o" id="cm" type="button">Copy message</button></div></div>
+</div>
 <div class="ft"><span>Nahid Sarwar, Dhaka, Bangladesh</span><a href="https://www.instagram.com/__awkwardcookie">Instagram</a><a href="https://www.facebook.com/nahid.sarwar3">Facebook</a><a href="#top">Back to top</a></div>
 </div></footer>
 
@@ -240,7 +251,7 @@ addEventListener('pointermove',e=>{if(grab===null)return;const d=e.clientX-grab;
 for(const n of['pointerup','pointercancel'])addEventListener(n,()=>grab=null);
 sg.onclick=e=>{const o=e.target.closest('.orb');if(!o||moved>8)return;const c=document.querySelector(`#work [data-n="${o.dataset.n}"]`);scrollY_(c.getBoundingClientRect().top+scrollY-Math.max(20,(innerHeight-c.offsetHeight)/2));c.querySelector('button').click()};
 const mo=document.getElementById('mo');if(calm)mo.hidden=true;
-mo.onclick=()=>{off=!off;root.classList.toggle('still',off);mo.firstChild.data=off?'Play':'Pause';lp.forEach(run);if(!off)requestAnimationFrame(wave)};
+mo.onclick=()=>{off=!off;root.classList.toggle('still',off);mo.firstChild.data=off?'Play':'Pause';lp.forEach(run)};
 // name: letters drop in, then react to the pointer
 const nm=document.getElementById('nm');let k=0;nm.setAttribute('aria-label',nm.textContent);
 nm.innerHTML=nm.textContent.split(' ').map(w=>`<span class="w" aria-hidden="true">${[...w].map(c=>`<span class="c" style="--i:${k++}">${c}</span>`).join('')}</span>`).join('');
@@ -253,10 +264,10 @@ if(fine&&!calm)all.forEach(b=>{const q=b.querySelector('button');b.onpointermove
 const dock=$('dock'),secs=['work','skills','experience','contact'].map($);
 let dy=scrollY,upw=false;const doc=()=>{const m=innerHeight*.5,d=scrollY-dy;if(Math.abs(d)>6){upw=d<0;dy=scrollY}const cur=secs.filter(e=>e.getBoundingClientRect().top<m).pop();dock.classList.toggle('in',secs[0].getBoundingClientRect().top<m&&secs[3].getBoundingClientRect().top>innerHeight&&upw);[...dock.children].forEach(a=>cur&&a.hash==='#'+cur.id?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};addEventListener('scroll',doc,{passive:true});doc();
 // work badge on a lanyard: a small rope simulation
-{const bd=$('bd'),cd=$('cd'),ci=$('ci'),jobs=[...document.querySelectorAll('.xg .job')],J=[['Riseup Labs','Assistant Manager, Brand & Communication','2026 to now','#c4f5cd'],['Musemind','Brand Content Executive','2024 to 2026','#d8ccff'],['Pencil Box','Operation Manager','2021 to 2024','#ffc4e1'],['Team Pritom','Talent Manager','2022 to 2024','#dcdcd6']];
-const N=7,H=316,P=Array.from({length:N+1},()=>({x:0,y:0,a:0,b:0}));let jn=-1,vis=false,hold=null,moved=0,lt=0,acc=0,wind=0;
+{const bd=$('bd'),cd=$('cd'),ci=$('ci'),jobs=[...document.querySelectorAll('.xg .job')],J=[['Riseup Labs','Assistant Manager, Brand & Communication','2026 to now','#c4f5cd','badge-riseup.jpg'],['Musemind','Brand Content Executive','2024 to 2026','#d8ccff','badge-musemind.jpg'],['Pencil Box','Operation Manager','2021 to 2024','#ffc4e1','badge-pencilbox.jpg'],['Team Pritom','Talent Manager','2022 to 2024','#dcdcd6','badge-pritom.jpg']];
+J.forEach(j=>new Image().src=j[4]);const N=7,H=316,P=Array.from({length:N+1},()=>({x:0,y:0,a:0,b:0}));let jn=-1,vis=false,hold=null,moved=0,lt=0,acc=0,wind=0;
 $('cb').lastElementChild.innerHTML=[9,16,24,13,20,26,11,18,8,22,14].map(h=>`<u style="height:${h}px"></u>`).join('');
-const fill=n=>{const j=J[n];$('cc').textContent=j[0];$('cr').textContent=j[1];$('cy').textContent=j[2];$('cp').style.background=j[3];$('st').style.stroke=j[3]};
+const fill=n=>{const j=J[n];$('cc').textContent=j[0];$('cr').textContent=j[1];$('cy').textContent=j[2];$('cp').style.background=j[3];$('cp').firstElementChild.src=j[4];$('st').style.stroke=j[3]};
 const job=n=>{if(n===jn)return;const first=jn<0;jn=n;if(first||calm)return fill(n);ci.classList.remove('fl');void ci.offsetWidth;ci.classList.add('fl');setTimeout(()=>fill(n),240);P[N].a-=(n%2?1:-1)*9};
 const seg=()=>(bd.offsetHeight*(bd.offsetHeight>520?.25:.13)+30)/(N-1);
 const rest=()=>{const x=bd.offsetWidth/2,s=seg();P.forEach((p,i)=>{p.x=p.a=x;p.y=p.b=i<N?-30+i*s:-30+(N-1)*s+H})};
@@ -275,7 +286,7 @@ new IntersectionObserver(([e])=>{const w=vis;vis=e.isIntersecting&&!calm;if(vis&
 let sj=0;addEventListener('scroll',()=>{if(innerWidth<1000)return;const m=innerHeight*.5,k=Math.max(0,jobs.filter(j=>j.getBoundingClientRect().top<m).length-1);if(k!==sj){sj=k;job(k)}},{passive:true})}
 // pointer with a name tag
 if(fine&&!calm){const cu=document.createElement('div');cu.id='cu';cu.setAttribute('aria-hidden','true');cu.innerHTML='<svg width="26" height="28" viewBox="0 0 26 28"><path d="M2 2L23.5 11.2L13.6 14.4L9 24.5Z" fill="#111" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/></svg><b style="opacity:0">You</b>';document.body.append(cu);const tg=cu.lastChild;let mx=0,my=0,x=0,y=0,on=false,first=true,lab='You';
-const name=t=>{if(!t||!t.closest)return'You';if(t.closest('.v.on'))return'';if(t.closest('.v button'))return'Play';if(t.closest('#cd'))return'Grab me';if(t.closest('.orb'))return'Watch';if(t.closest('#mail,#copy'))return'Email me';if(t.closest('a,button'))return'Click';if(t.closest('#sg')&&!t.closest('.bar'))return'Drag to spin';if(t.closest('#contact'))return'Say hi';return'You'};
+const name=t=>{if(!t||!t.closest)return'You';if(t.closest('.v.on'))return'';if(t.closest('.v button'))return'Play';if(t.closest('#cd'))return'Grab me';if(t.closest('.orb'))return'Watch';if(t.closest('#mail,#copy'))return'Email me';if(t.closest('a,button'))return'Click';if(t.closest('#sg')&&!t.closest('.bar'))return'Drag to spin';return'You'};
 addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;mx=e.clientX;my=e.clientY;if(first){x=mx;y=my;first=false}const n=name(e.target);root.classList.toggle('cz',!!n);cu.style.opacity=n?1:0;if(n&&n!==lab){lab=n;tg.textContent=n;cu.classList.toggle('hot',n!=='You');tg.style.opacity=n==='You'?0:1;tg.classList.remove('sw');void tg.offsetWidth;tg.classList.add('sw')}cu.firstChild.style.transform=`translate(${mx-2}px,${my-2}px)`;if(!on){on=true;requestAnimationFrame(mv)}},{passive:true});
 root.addEventListener('pointerleave',()=>cu.style.opacity=0);
 const mv=()=>{x+=(mx-x)*.22;y+=(my-y)*.22;tg.style.translate=`${(Math.min(x+18,innerWidth-tg.offsetWidth-6)).toFixed(1)}px ${(Math.min(y+22,innerHeight-36)).toFixed(1)}px`;if(Math.abs(mx-x)+Math.abs(my-y)>.2)requestAnimationFrame(mv);else on=false}}
@@ -285,11 +296,12 @@ if(!calm)addEventListener('scroll',()=>{if(tick||off)return;tick=1;const go=()=>
 // work section takes the colour of the reel in focus
 const work=document.getElementById('work'),tint=e=>work.style.setProperty('--w',e.dataset.w),tio=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&tint(e.target)),{rootMargin:'-45% 0px -45% 0px'});
 work.querySelectorAll('[data-w]').forEach(e=>{tio.observe(e);e.onpointerenter=()=>tint(e)});
-// voice wave above the footer
-const wv=document.getElementById('wv'),N=innerWidth<640?28:64;wv.innerHTML='<i></i>'.repeat(N);const bs=[...wv.children];bs.forEach((b,i)=>b.style.setProperty('--wc',`color-mix(in oklab,${i<N/2?'var(--m)':'var(--l)'},var(--p) ${Math.round(i<N/2?i/N*200:200-i/N*200)}%)`));let mx=-1,vis=false;
-const draw=t=>bs.forEach((b,i)=>{const x=i/N,h=.12+.5*Math.abs(Math.sin(x*9+t/900)*Math.sin(x*23-t/640)),n=mx<0?0:Math.max(0,1-Math.abs(x-mx)*7);b.style.setProperty('--h',Math.min(1,h+n*.5).toFixed(3))});
-function wave(t){if(off||!vis)return;draw(t);requestAnimationFrame(wave)}
-draw(700);const wio=new IntersectionObserver(([e])=>{const was=vis;vis=e.isIntersecting;if(vis&&!was)requestAnimationFrame(wave)});wio.observe(wv);
-const ct=document.getElementById('contact');ct.onpointermove=e=>{const r=wv.getBoundingClientRect();mx=(e.clientX-r.x)/r.width};ct.onpointerleave=()=>mx=-1;
+// message builder: pick what you need, get a ready message
+{const pk=[...document.querySelectorAll('.pk button')],msg=$('msg'),cm=$('cm');let tx='';
+const build=()=>{const on=pk.filter(b=>b.getAttribute('aria-pressed')==='true'),a='Hi Nahid,\nI saw your website. ',z='\nCan we talk this week?';msg.textContent=a+(on.length?'I need help with ':'I have a project in mind.');
+on.forEach((b,i)=>{const m=document.createElement('mark');m.textContent=b.dataset.t;m.style.setProperty('--b',b.style.getPropertyValue('--b'));msg.append(i?(i===on.length-1?' and ':', '):'',m)});msg.append((on.length?'.':'')+z);tx=msg.textContent;
+$('send').href='mailto:nsarwar221@gmail.com?subject='+encodeURIComponent('Hello from your website')+'&body='+encodeURIComponent(tx.replace(/\n/g,'\r\n'));msg.classList.remove('pop');void msg.offsetWidth;msg.classList.add('pop')};
+pk.forEach(b=>b.onclick=()=>{b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');build()});build();
+let ti;cm.onclick=async()=>{let ok=true;try{await navigator.clipboard.writeText(tx)}catch{const r=document.createRange();r.selectNodeContents(msg);const s=getSelection();s.removeAllRanges();s.addRange(r);ok=document.execCommand('copy')}cm.textContent=ok?'Copied':'Press copy on the text';clearTimeout(ti);ti=setTimeout(()=>cm.textContent='Copy message',2200)}}
 }</script>
 </body></html>
