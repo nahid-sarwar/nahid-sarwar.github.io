@@ -33,14 +33,13 @@ h3{font-weight:700;font-size:21px;line-height:1.25;letter-spacing:-.01em}
 </style></head><body>
 
 <style>
-.hero{color-scheme:light;background:var(--soft);color:var(--ink);height:250svh;position:relative}
-.sg{position:sticky;top:0;height:100svh;min-height:540px;overflow:clip;--bar:clamp(108px,8.4vw,142px);--ph:min(63svh,112vw,calc(100svh - var(--bar) - 150px));touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.hero{color-scheme:light;background:var(--soft);color:var(--ink);position:relative}
+.sg{position:relative;height:100svh;min-height:540px;overflow:clip;--bar:clamp(108px,8.4vw,142px);--ph:min(63svh,112vw,calc(100svh - var(--bar) - 150px));touch-action:pan-y;user-select:none;-webkit-user-select:none}
 .sg nav{display:flex;flex-wrap:wrap;gap:0 24px;padding:10px max(5vw,20px);position:relative;z-index:300}.sg nav a,#mo{display:flex;align-items:center;min-height:44px;font:500 17px/1.5 "DM Sans",system-ui,sans-serif;text-decoration:none;color:inherit;background:none;border:0;padding:0;cursor:pointer}.sg nav a:hover,#mo:hover{text-decoration:underline;text-underline-offset:5px}#mo{margin-left:auto}
 h1{position:absolute;z-index:2;top:62px;left:3.4vw;right:3.4vw;display:flex;justify-content:space-between;font-weight:800;font-size:min(14.7vw,27svh);line-height:.95;letter-spacing:-.03em}
 h1 .w{display:block;white-space:nowrap;will-change:transform}h1 .c{display:inline-block;animation:drop .9s calc(var(--i)*55ms) cubic-bezier(.2,1.5,.4,1) backwards;transition:font-weight .25s,color .25s}
 @keyframes drop{from{transform:translateY(-1.3em) rotate(calc((var(--i) - 5)*7deg))}}
-.say{position:absolute;z-index:2;top:72px;left:3.4vw;right:3.4vw;font-weight:800;font-size:min(9vw,15svh);line-height:1;letter-spacing:-.03em;color:#111}.say span{display:flex;justify-content:space-between}.say span:first-child{justify-content:center}
-.say{opacity:0}
+
 .disc{position:absolute;z-index:1;left:50%;bottom:calc(var(--bar) - 6svh);width:calc(var(--ph)*.98);aspect-ratio:1;margin-left:calc(var(--ph)*-.49);border-radius:50%;background:var(--p);animation:hue 14s infinite;will-change:transform}
 @keyframes hue{0%,28%{background:var(--p)}33%,61%{background:var(--m)}66%,94%{background:var(--l)}100%{background:var(--p)}}
 .me{position:absolute;z-index:100;left:50%;bottom:var(--bar);height:var(--ph);width:auto;max-width:none;transform:translateX(-50%);transform-origin:50% 100%;pointer-events:none}
@@ -49,19 +48,18 @@ h1 .w{display:block;white-space:nowrap;will-change:transform}h1 .c{display:inlin
 .bar{position:absolute;z-index:250;left:0;right:0;bottom:0;min-height:var(--bar);background:#111;color:#fff;padding:16px max(5vw,20px);display:flex;align-items:center;justify-content:space-between;gap:12px 32px}
 .bar p{font-size:clamp(15px,1.15vw,19px);line-height:1.4;color:#c9c9c4}.bar p b{display:block;color:#fff;font-size:clamp(21px,2.35vw,40px);line-height:1.12;letter-spacing:-.02em;margin-bottom:4px;text-wrap:balance}
 .acts{display:flex;flex-wrap:wrap;gap:12px}.bar .acts{flex:none}.bar .btn{background:#fff;border-color:#fff;color:#111}.bar .btn.o2{background:none;color:#fff}.bar .btn:hover{background:var(--m);border-color:var(--m);color:#111}.bar :focus-visible{outline-color:#fff}
-@media(max-width:760px){.sg{--bar:172px;--ph:min(122vw,calc(100svh - var(--bar) - 72px - 40vw))}.orb{height:calc(var(--ph)*.43);border-radius:12px}.bar{flex-direction:column;align-items:flex-start;justify-content:center}h1{display:block;font-size:27vw;line-height:.82;top:72px;left:4vw}.say{font-size:12.4vw;top:70px}.say span,.say span:first-child{display:block;text-align:center}#mo,.sg nav a{font-size:16px}.sg nav{gap:0 18px}}
-@media(min-width:561px) and (max-width:760px){h1{display:flex;font-size:15.4vw;line-height:.95}.say{font-size:9vw}.say span,.say span:first-child{display:flex}.say span:first-child{justify-content:center}.sg{--bar:140px;--ph:min(56svh,70vw)}}
+@media(max-width:760px){.sg{--bar:172px;--ph:min(122vw,calc(100svh - var(--bar) - 72px - 40vw))}.orb{height:calc(var(--ph)*.43);border-radius:12px}.bar{flex-direction:column;align-items:flex-start;justify-content:center}h1{display:block;font-size:27vw;line-height:.82;top:72px;left:4vw}#mo,.sg nav a{font-size:16px}.sg nav{gap:0 18px}}
+@media(min-width:561px) and (max-width:760px){h1{display:flex;font-size:15.4vw;line-height:.95}.sg{--bar:140px;--ph:min(56svh,70vw)}}
 @media(max-width:480px){.sg nav{gap:0 14px;flex-wrap:nowrap}#mo span{display:none}}@media(max-width:380px){.sg nav{gap:0 11px}#mo,.sg nav a{font-size:15px}}
-.calm .hero{height:auto}.calm .sg{position:relative}.calm .say{display:none}
+.calm .hero{height:auto}.calm .sg{position:relative}
 .mq{background:#111;color:#fff;overflow:clip;padding:18px 0;border-top:0}.mq div{display:flex;width:max-content;animation:mq 38s linear infinite}
 .mq span{transform:skewX(var(--sk,0deg));font-weight:800;font-size:clamp(26px,3.6vw,44px);letter-spacing:-.022em;white-space:nowrap;display:flex;align-items:center}.mq span::after{content:"";width:.5em;height:.5em;margin:0 .6em;background:var(--q);border-radius:var(--rr,50%);animation:sp 7s linear infinite}
 .mq span:nth-child(4n+1){--q:var(--l)}.mq span:nth-child(4n+2){--q:var(--m);--rr:0}.mq span:nth-child(4n+3){--q:var(--p);--rr:50% 50% 0 0}.mq span:nth-child(4n){--q:var(--y);--rr:0 100% 0 100%}
 @keyframes mq{to{transform:translateX(-50%)}}@keyframes sp{to{transform:rotate(1turn)}}
 </style>
 <header class="hero" id="top"><div class="sg" id="sg">
-<nav aria-label="Main"><a href="#work">Work</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a><button id="mo" type="button">Pause<span>&nbsp;motion</span></button></nav>
+<nav aria-label="Main"><a href="#experience">Experience</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a><button id="mo" type="button">Pause<span>&nbsp;motion</span></button></nav>
 <h1 id="nm">Nahid Sarwar</h1>
-<p class="say" id="say"><span>You stopped scrolling. </span><span><b>That’s</b> <b>my job.</b></span></p>
 <div class="disc" id="disc"></div>
 <div id="ring" aria-hidden="true"></div>
 <img class="me" id="me" src="nahid.webp" width="1033" height="1051" alt="Portrait of Nahid Sarwar in glasses and a black turtleneck" draggable="false">
@@ -72,9 +70,47 @@ h1 .w{display:block;white-space:nowrap;will-change:transform}h1 .c{display:inlin
 #dock.in{max-width:none;margin:0;transform:translate(-50%,0);visibility:visible}#dock a{display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:12px;font-weight:500;font-size:16px;text-decoration:none}#dock a:hover,#dock a[aria-current]{background:#fff;color:#111}#dock a:focus-visible{outline-color:#fff;outline-offset:-3px}
 @media(max-width:480px){#dock a{padding:0 11px;font-size:15px}}
 </style>
-<nav id="dock" aria-label="Sections"><a href="#work">Work</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<nav id="dock" aria-label="Sections"><a href="#experience">Experience</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
 <div class="mq" aria-hidden="true"><div><span>Brand voice</span><span>Copywriting</span><span>On camera</span><span>Content strategy</span><span>Community</span><span>Scripting</span><span>Campaigns</span><span>Personal branding</span><span>Brand voice</span><span>Copywriting</span><span>On camera</span><span>Content strategy</span><span>Community</span><span>Scripting</span><span>Campaigns</span><span>Personal branding</span></div></div>
 
+<style>
+.exp{background:light-dark(#f3f3f0,#242423)}
+.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:12px clamp(24px,5vw,80px);border-top:1px solid var(--line);padding:clamp(24px,3vw,36px) 0}.exp h2{margin-bottom:clamp(28px,4vw,48px)}
+.job>h3{font-size:clamp(24px,2.8vw,32px);letter-spacing:-.025em}
+.role+.role{margin-top:30px}.role h4{margin:0;font-size:19px;line-height:1.3}.role time,.role .t{display:block;color:var(--mute);font-size:16px;margin:2px 0 10px}
+.role li{padding-left:22px;position:relative;margin-top:6px;max-width:62ch}.role li::before{content:"";position:absolute;left:0;top:.42em;width:8px;height:13px;border-radius:2px;background:var(--jc,var(--y))}.job:nth-of-type(2){--jc:light-dark(#a78bfa,#d8ccff)}.job:nth-of-type(3){--jc:light-dark(#f08cc0,#ffc4e1)}.job:nth-of-type(4){--jc:light-dark(#5cc77a,#c4f5cd)}.job>h3{transition:transform .3s}.job:hover>h3{transform:translateX(12px)}
+.job.now>h3 span{display:table;margin-top:10px;background:var(--y);color:#111;font-size:15px;letter-spacing:0;padding:4px 10px;border-radius:8px}
+@media(max-width:640px){.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<style>
+.exp{overflow-x:clip}.exp .in{position:relative}.xg{display:grid;grid-template-columns:minmax(0,1fr) clamp(340px,27vw,480px);gap:0 clamp(24px,4vw,64px)}
+#bd{position:sticky;top:0;height:100svh;min-height:560px;z-index:5;align-self:start;margin-top:clamp(-150px,-9vw,-90px)}
+#bd svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}#bd path{fill:none;stroke-linecap:butt;stroke-linejoin:round}#bd text{font:700 11px "DM Sans",system-ui,sans-serif;fill:#111}
+#cd{position:absolute;left:0;top:0;width:232px;height:344px;margin-left:-116px;transform-origin:116px 0;padding:0;border:0;background:none;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;perspective:900px;color:#111;text-align:left;font:15px/1.35 "DM Sans",system-ui,sans-serif}#cd:active{cursor:grabbing}
+#cd .cl{position:absolute;left:50%;top:-13px;width:30px;height:30px;margin-left:-15px;border-radius:9px;background:linear-gradient(#5b5b58,#232322);z-index:2}
+#ci{position:absolute;inset:0;background:#fff;border-radius:22px;box-shadow:0 0 0 1px #0000001a,0 26px 50px #0000003b;padding:30px 14px 14px;display:flex;flex-direction:column}
+#ci::before{content:"";position:absolute;top:11px;left:50%;width:52px;height:9px;margin-left:-26px;border-radius:9px;background:#dcdcd7}
+#cp{height:158px;border-radius:14px;overflow:hidden;position:relative;transition:background-color .3s}#cp img{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}
+#ci b{font-size:22px;line-height:1.1;letter-spacing:-.02em;margin:12px 2px 3px}#cr{margin:0 2px;min-height:2.7em;color:#444}#cb{margin-top:auto;display:flex;align-items:flex-end;justify-content:space-between;gap:10px;padding:0 2px;font-weight:700}
+#cb i{display:flex;align-items:center;gap:2px;height:26px}#cb i u{width:3px;border-radius:3px;background:#111}
+#ci.fl{animation:fp .5s ease-in-out}@keyframes fp{50%{transform:rotateY(90deg)}}
+#hint{position:absolute;bottom:22px;left:0;right:0;text-align:center;font-size:14px;color:var(--mute)}
+@media(min-width:641px){.xg .job{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}}
+@media(max-width:999px){.xg{display:flex;flex-direction:column}#bd{order:-1;align-self:stretch;position:relative;height:500px;min-height:0;margin:0 0 12px;clip-path:inset(0 -100vw -100px)}#hint{bottom:0}}
+</style>
+<section class="band exp" id="experience"><div class="in">
+<h2>Where I’ve worked</h2>
+<div class="xg"><div>
+<div class="up job now"><h3>Riseup Labs<span>Current role</span></h3><div class="role"><h4>Assistant Manager, Brand &amp; Communication</h4><span class="t">Sep 2026 to present</span><ul><li>Manage the company’s social media and shape its brand voice.</li><li>Plan content strategy and write copy that makes complex technology easy to understand.</li><li>Present on camera in brand videos.</li><li>Create culture content about the people behind the company.</li></ul></div></div>
+<div class="up job"><h3>Musemind</h3><div>
+<div class="role"><h4>Brand Content Executive</h4><span class="t">Jan 2026 to Aug 2026</span><ul><li>Led content planning, scheduling and distribution across LinkedIn, Instagram and X.</li><li>Curated UI/UX case studies on Dribbble and Behance for a global design community.</li><li>Managed LinkedIn for company leadership, including the CEO and COO.</li><li>Supported video production with scripts, content direction and on-camera presenting.</li><li>Reviewed campaign visuals in Figma with the design, marketing and leadership teams.</li></ul></div>
+<div class="role"><h4>Social Media Executive</h4><span class="t">Oct 2024 to Feb 2026</span><ul><li>Ran daily social media, content calendars and organic growth across channels.</li><li>Used on-page SEO practices to increase organic reach and engagement.</li><li>Handled comments, messages and audience interactions.</li></ul></div></div></div>
+<div class="up job"><h3>Pencil Box</h3><div>
+<div class="role"><h4>Operation Manager</h4><span class="t">Mar 2024 to Sep 2024</span><ul><li>Managed office operations, staff coordination, budgets and process improvements.</li></ul></div>
+<div class="role"><h4>Client Service Manager</h4><span class="t">Dec 2021 to Feb 2024</span><ul><li>Managed client relationships, improved customer satisfaction and supported campaign delivery.</li></ul></div></div></div>
+<div class="up job"><h3>Team Pritom</h3><div class="role"><h4>Talent Manager</h4><span class="t">Jan 2022 to Sep 2024</span><ul><li>Managed talent relationships, communication and development initiatives.</li></ul></div></div>
+</div><div id="bd"><svg aria-hidden="true"><path id="sh" stroke="#0000002e" stroke-width="19" transform="translate(5 7)"/><path id="st" stroke-width="18"/><text dy="4"><textPath href="#st" startOffset="8">Nahid Sarwar &#160; Nahid Sarwar &#160; Nahid Sarwar &#160; Nahid Sarwar &#160; Nahid Sarwar</textPath></text></svg><button id="cd" type="button" aria-label="Work badge. Press to see the next job"><span class="cl"></span><span id="ci"><span id="cp"><img src="badge-riseup.jpg?2" width="612" height="474" alt="" draggable="false"></span><b id="cc"></b><span id="cr"></span><span id="cb"><span id="cy"></span><i aria-hidden="true"></i></span></span></button><p id="hint">Grab it and swing, or tap for the next job</p></div></div>
+</div></section>
 <style>
 .work{background:var(--w,#111);color:#fff;transition:background-color .8s}.work .hd{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px clamp(24px,5vw,80px);align-items:end;margin-bottom:clamp(32px,4vw,56px)}.work .hd p{color:#dededa}
 .lead-r{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:20px clamp(20px,3vw,40px);align-items:end;margin-bottom:clamp(36px,5vw,64px)}
@@ -131,51 +167,12 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 </div></section>
 
 <style>
-.exp{background:light-dark(#f3f3f0,#242423)}
-.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:12px clamp(24px,5vw,80px);border-top:1px solid var(--line);padding:clamp(24px,3vw,36px) 0}.exp h2{margin-bottom:clamp(28px,4vw,48px)}
-.job>h3{font-size:clamp(24px,2.8vw,32px);letter-spacing:-.025em}
-.role+.role{margin-top:30px}.role h4{margin:0;font-size:19px;line-height:1.3}.role time,.role .t{display:block;color:var(--mute);font-size:16px;margin:2px 0 10px}
-.role li{padding-left:22px;position:relative;margin-top:6px;max-width:62ch}.role li::before{content:"";position:absolute;left:0;top:.42em;width:8px;height:13px;border-radius:2px;background:var(--jc,var(--y))}.job:nth-of-type(2){--jc:light-dark(#a78bfa,#d8ccff)}.job:nth-of-type(3){--jc:light-dark(#f08cc0,#ffc4e1)}.job:nth-of-type(4){--jc:light-dark(#5cc77a,#c4f5cd)}.job>h3{transition:transform .3s}.job:hover>h3{transform:translateX(12px)}
-.job.now>h3 span{display:table;margin-top:10px;background:var(--y);color:#111;font-size:15px;letter-spacing:0;padding:4px 10px;border-radius:8px}
-@media(max-width:640px){.job{grid-template-columns:minmax(0,1fr)}}
-</style>
-<style>
-.exp{overflow-x:clip}.exp .in{position:relative}.xg{display:grid;grid-template-columns:minmax(0,1fr) clamp(340px,27vw,480px);gap:0 clamp(24px,4vw,64px)}
-#bd{position:sticky;top:0;height:100svh;min-height:560px;z-index:5;align-self:start;margin-top:clamp(-150px,-9vw,-90px)}
-#bd svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}#bd path{fill:none;stroke-linecap:butt;stroke-linejoin:round}#bd text{font:700 11px "DM Sans",system-ui,sans-serif;fill:#111}
-#cd{position:absolute;left:0;top:0;width:232px;height:344px;margin-left:-116px;transform-origin:116px 0;padding:0;border:0;background:none;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;perspective:900px;color:#111;text-align:left;font:15px/1.35 "DM Sans",system-ui,sans-serif}#cd:active{cursor:grabbing}
-#cd .cl{position:absolute;left:50%;top:-13px;width:30px;height:30px;margin-left:-15px;border-radius:9px;background:linear-gradient(#5b5b58,#232322);z-index:2}
-#ci{position:absolute;inset:0;background:#fff;border-radius:22px;box-shadow:0 0 0 1px #0000001a,0 26px 50px #0000003b;padding:30px 14px 14px;display:flex;flex-direction:column}
-#ci::before{content:"";position:absolute;top:11px;left:50%;width:52px;height:9px;margin-left:-26px;border-radius:9px;background:#dcdcd7}
-#cp{height:158px;border-radius:14px;overflow:hidden;position:relative;transition:background-color .3s}#cp img{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}
-#ci b{font-size:22px;line-height:1.1;letter-spacing:-.02em;margin:12px 2px 3px}#cr{margin:0 2px;min-height:2.7em;color:#444}#cb{margin-top:auto;display:flex;align-items:flex-end;justify-content:space-between;gap:10px;padding:0 2px;font-weight:700}
-#cb i{display:flex;align-items:center;gap:2px;height:26px}#cb i u{width:3px;border-radius:3px;background:#111}
-#ci.fl{animation:fp .5s ease-in-out}@keyframes fp{50%{transform:rotateY(90deg)}}
-#hint{position:absolute;bottom:22px;left:0;right:0;text-align:center;font-size:14px;color:var(--mute)}
-@media(min-width:641px){.xg .job{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}}
-@media(max-width:999px){.xg{display:flex;flex-direction:column}#bd{order:-1;align-self:stretch;position:relative;height:500px;min-height:0;margin:0 0 12px;clip-path:inset(0 -100vw -100px)}#hint{bottom:0}}
-</style>
-<section class="band exp" id="experience"><div class="in">
-<h2>Where I’ve worked</h2>
-<div class="xg"><div>
-<div class="up job now"><h3>Riseup Labs<span>Current role</span></h3><div class="role"><h4>Assistant Manager, Brand &amp; Communication</h4><span class="t">Sep 2026 to present</span><ul><li>Manage the company’s social media and shape its brand voice.</li><li>Plan content strategy and write copy that makes complex technology easy to understand.</li><li>Present on camera in brand videos.</li><li>Create culture content about the people behind the company.</li></ul></div></div>
-<div class="up job"><h3>Musemind</h3><div>
-<div class="role"><h4>Brand Content Executive</h4><span class="t">Jan 2026 to Aug 2026</span><ul><li>Led content planning, scheduling and distribution across LinkedIn, Instagram and X.</li><li>Curated UI/UX case studies on Dribbble and Behance for a global design community.</li><li>Managed LinkedIn for company leadership, including the CEO and COO.</li><li>Supported video production with scripts, content direction and on-camera presenting.</li><li>Reviewed campaign visuals in Figma with the design, marketing and leadership teams.</li></ul></div>
-<div class="role"><h4>Social Media Executive</h4><span class="t">Oct 2024 to Feb 2026</span><ul><li>Ran daily social media, content calendars and organic growth across channels.</li><li>Used on-page SEO practices to increase organic reach and engagement.</li><li>Handled comments, messages and audience interactions.</li></ul></div></div></div>
-<div class="up job"><h3>Pencil Box</h3><div>
-<div class="role"><h4>Operation Manager</h4><span class="t">Mar 2024 to Sep 2024</span><ul><li>Managed office operations, staff coordination, budgets and process improvements.</li></ul></div>
-<div class="role"><h4>Client Service Manager</h4><span class="t">Dec 2021 to Feb 2024</span><ul><li>Managed client relationships, improved customer satisfaction and supported campaign delivery.</li></ul></div></div></div>
-<div class="up job"><h3>Team Pritom</h3><div class="role"><h4>Talent Manager</h4><span class="t">Jan 2022 to Sep 2024</span><ul><li>Managed talent relationships, communication and development initiatives.</li></ul></div></div>
-</div><div id="bd"><svg aria-hidden="true"><path id="sh" stroke="#0000002e" stroke-width="19" transform="translate(5 7)"/><path id="st" stroke-width="18"/><text dy="4"><textPath href="#st" startOffset="8">Nahid Sarwar &#160; Nahid Sarwar &#160; Nahid Sarwar &#160; Nahid Sarwar &#160; Nahid Sarwar</textPath></text></svg><button id="cd" type="button" aria-label="Work badge. Press to see the next job"><span class="cl"></span><span id="ci"><span id="cp"><img src="badge-riseup.jpg?2" width="612" height="474" alt="" draggable="false"></span><b id="cc"></b><span id="cr"></span><span id="cb"><span id="cy"></span><i aria-hidden="true"></i></span></span></button><p id="hint">Grab it and swing, or tap for the next job</p></div></div>
-</div></section>
-
-<style>
-.two{display:grid;gap:clamp(48px,6vw,88px)}.aw ul,.ed ul{display:grid;gap:clamp(20px,2.4vw,36px);grid-template-columns:repeat(3,minmax(0,1fr))}.ed ul{grid-template-columns:repeat(2,minmax(0,1fr))}.two .aw li{border:0;padding:0}.ph{display:block;border-radius:22px;overflow:hidden;margin-bottom:16px;aspect-ratio:4/5;background:var(--soft)}.ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}.aw li:hover img{transform:scale(1.04)}.calm .ph img{transition:none}.two h2{font-size:clamp(28px,3.4vw,38px);margin-bottom:24px}
+.aws{background:var(--soft)}.two{display:grid;gap:clamp(48px,6vw,88px)}.aw ul,.ed ul{display:grid;gap:clamp(20px,2.4vw,36px);grid-template-columns:repeat(3,minmax(0,1fr))}.ed ul{grid-template-columns:repeat(2,minmax(0,1fr))}.two .aw li{border:0;padding:0}.aw ul{padding-top:clamp(28px,4vw,64px)}.ph{display:block;position:relative;aspect-ratio:1/.86;margin-bottom:18px;clip-path:inset(-60% 0 0 round 0 0 26px 26px)}.ph::before{content:"";position:absolute;inset:0;border-radius:26px;background:var(--b)}.aw li:nth-child(1){--b:var(--l)}.aw li:nth-child(2){--b:var(--m)}.aw li:nth-child(3){--b:var(--p)}.ph img{position:absolute;left:0;bottom:0;width:100%;height:auto;transform-origin:50% 100%;transition:transform .55s cubic-bezier(.2,.8,.2,1)}.aw li:hover img{transform:scale(1.05)}.aw h3{font-size:clamp(21px,1.9vw,30px);letter-spacing:-.02em;line-height:1.15}.calm .ph img{transition:none}.two h2{font-size:clamp(28px,3.4vw,38px);margin-bottom:24px}
 .two li{border-top:1px solid var(--line);padding:18px 0}.two li p{color:var(--mute);font-size:16px}
-@media(max-width:640px){.aw ul,.ed ul{grid-template-columns:minmax(0,1fr)}.ed ul{gap:0}}
+@media(max-width:640px){.aw ul,.ed ul{grid-template-columns:minmax(0,1fr)}.ed ul{gap:0}.aw ul{gap:72px}}
 </style>
-<section class="band"><div class="in two">
-<div class="aw"><h2>Awards at Musemind</h2><ul><li><span class="ph"><img src="award-influencer.jpg" width="880" height="1100" loading="lazy" alt="Nahid holding the Influencer of Musemind trophy"></span><h3>Influencer of Musemind</h3><p>Fourth quarter</p></li><li><span class="ph"><img src="award-spark.jpg" width="880" height="1100" loading="lazy" alt="Nahid holding up his Spark Award"></span><h3>Spark Award of Quarter</h3><p>Third quarter</p></li><li><span class="ph"><img src="award-rising.jpg" width="880" height="1100" loading="lazy" alt="Nahid with his Rising Star certificate in front of the Musemind sign"></span><h3>Rising Star Award</h3><p>First quarter</p></li></ul></div>
+<section class="band aws"><div class="in two">
+<div class="aw"><h2>Awards at Musemind</h2><ul><li><span class="ph"><img src="aw-influencer.webp" width="800" height="848" loading="lazy" alt="Nahid holding the Influencer of Musemind trophy"></span><h3>Influencer of Musemind</h3><p>Fourth quarter, 2025</p></li><li><span class="ph"><img src="aw-spark.webp" width="800" height="848" loading="lazy" alt="Nahid holding up his Spark Award"></span><h3>Spark Award of Quarter</h3><p>Third quarter, 2025</p></li><li><span class="ph"><img src="aw-rising.webp" width="800" height="848" loading="lazy" alt="Nahid with his Rising Star certificate in front of the Musemind sign"></span><h3>Rising Star Award</h3><p>First quarter, 2025</p></li></ul></div>
 <div class="ed"><h2>Education</h2><ul><li><h3>Bachelor of Arts in English</h3><p>Daffodil International University, 2018 to 2021</p></li><li><h3>Science</h3><p>Rajshahi Government Model School &amp; College, 2013 to 2015</p></li></ul></div>
 </div></section>
 
@@ -235,14 +232,13 @@ const lp=[...document.querySelectorAll('.v .lp')],rv=os.map(o=>o.firstChild),vio
 const ease=(a,b,x)=>{x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)};
 function place(){const W=sg.clientWidth,H=sg.clientHeight,run_=hero.offsetHeight-H,p=calm||run_<=0?0:Math.min(1,Math.max(0,scrollY/run_)),
 bar=parseFloat(getComputedStyle($('me')).bottom),ph=$('me').offsetHeight,base=H-bar,ch=os[0].offsetHeight,
-go=ease(.08,.46,p),say=ease(.4,.62,p),sb=calm?0:$("say").offsetTop+$("say").offsetHeight,rx=Math.min(W*.44,1000)*(1+.12*Math.sin(p*Math.PI)),front=base-ch*.44,b0=base-ph*.62,back=b0+say*Math.max(0,sb+ch*.36-b0),mid=(front+back)/2,ty=(front-back)/2;
+go=ease(.08,.46,p),rx=Math.min(W*.44,1000)*(1+.12*Math.sin(p*Math.PI)),front=base-ch*.44,b0=base-ph*.62,back=b0,mid=(front+back)/2,ty=(front-back)/2;
 os.forEach((o,i)=>{const a=ang+p*5+i/os.length*Math.PI*2,z=Math.cos(a),x=Math.sin(a)*rx,k=.5+.5*(z+1)/2;
 o.style.transform=`translate(-50%,-50%) translate(${x.toFixed(1)}px,${(mid+z*ty).toFixed(1)}px) rotate(${(Math.sin(a)*7).toFixed(2)}deg) scale(${k.toFixed(3)})`;
 const zi=z>.25?200+Math.round(z*40):10+Math.round((z+1)*30);if(o._z!==zi)o.style.zIndex=o._z=zi;
 const v=rv[i],want=!off&&live&&z>-.25;if(v._p!==want){v._p=want;want?v.play().catch(()=>{}):v.pause()}});
 if(calm)return;
 const w=nm.children;if(w[1]){const two=getComputedStyle(nm).display==='block';w[0].style.transform=`translateX(${-go*(two?110:62)}vw)`;w[1].style.transform=`translateX(${go*(two?110:72)}vw)`}
-$('say').style.opacity=say;$('say').style.transform=`translateY(${(1-say)*60}px) scale(${.86+.14*say})`;
 $('disc').style.transform=`scale(${1+ease(.2,.75,p)*Math.hypot(W,H)/ph*2.1})`;
 $('disc').style.opacity=1-.5*ease(.35,.75,p);$('me').style.transform=`translateX(-50%) scale(${W<761?1:1+.05*ease(.1,.6,p)})`}
 function spin(t){if(!live)return;const dt=Math.min(50,t-last);last=t;if(!grab){vel*=.95;ang+=vel+(off?0:dt*.00026)}place();requestAnimationFrame(spin)}
@@ -261,7 +257,7 @@ if(fine){hero.onpointermove=e=>{if(off)return;once();cs.forEach(c=>{const r=c.ge
 hero.onpointerleave=()=>cs.forEach(c=>{c.style.fontWeight='';c.style.color=''})}
 if(calm){place();addEventListener('resize',place)}else{new IntersectionObserver(([e])=>{const w=live;live=e.isIntersecting;if(live&&!w){last=performance.now();requestAnimationFrame(spin)}else if(!live)rv.forEach(v=>{v._p=false;v.pause()})}).observe(sg);requestAnimationFrame(spin)}
 if(fine&&!calm)all.forEach(b=>{const q=b.querySelector('button');b.onpointermove=e=>{if(off||b.classList.contains('on'))return;const r=b.getBoundingClientRect(),x=(e.clientX-r.x)/r.width,y=(e.clientY-r.y)/r.height;b.style.transform=`perspective(900px) rotateY(${(x-.5)*14}deg) rotateX(${(.5-y)*10}deg)`;q.style.setProperty('--bx',e.clientX-r.x-42+'px');q.style.setProperty('--by',e.clientY-r.y-r.height+42+'px')};b.onpointerleave=()=>{b.style.transform='';q.style.setProperty('--bx','0px');q.style.setProperty('--by','0px')}});
-const dock=$('dock'),secs=['work','skills','experience','contact'].map($);
+const dock=$('dock'),secs=['experience','work','skills','contact'].map($);
 let dy=scrollY,upw=false;const doc=()=>{const m=innerHeight*.5,d=scrollY-dy;if(Math.abs(d)>6){upw=d<0;dy=scrollY}const cur=secs.filter(e=>e.getBoundingClientRect().top<m).pop();dock.classList.toggle('in',secs[0].getBoundingClientRect().top<m&&secs[3].getBoundingClientRect().top>innerHeight&&upw);[...dock.children].forEach(a=>cur&&a.hash==='#'+cur.id?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};addEventListener('scroll',doc,{passive:true});doc();
 // work badge on a lanyard: a small rope simulation
 {const bd=$('bd'),cd=$('cd'),ci=$('ci'),jobs=[...document.querySelectorAll('.xg .job')],J=[['Riseup Labs','Assistant Manager, Brand & Communication','2026 to now','#c4f5cd','badge-riseup.jpg?2'],['Musemind','Brand Content Executive','2024 to 2026','#d8ccff','badge-musemind.jpg?2'],['Pencil Box','Operation Manager','2021 to 2024','#ffc4e1','badge-pencilbox.jpg?2'],['Team Pritom','Talent Manager','2022 to 2024','#dcdcd6','badge-pritom.jpg?3']];
