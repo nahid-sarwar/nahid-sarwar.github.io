@@ -51,7 +51,7 @@ h1 .w{display:block;white-space:nowrap;will-change:transform}h1 .c{display:inlin
 .acts{display:flex;flex-wrap:wrap;gap:12px}.bar .acts{flex:none}.bar .btn{background:#fff;border-color:#fff;color:#111}.bar .btn.o2{background:none;color:#fff}.bar .btn:hover{background:var(--m);border-color:var(--m);color:#111}.bar :focus-visible{outline-color:#fff}
 @media(max-width:760px){.sg{--bar:172px;--ph:min(122vw,calc(100svh - var(--bar) - 72px - 40vw))}.orb{height:calc(var(--ph)*.43);border-radius:12px}.bar{flex-direction:column;align-items:flex-start;justify-content:center}h1{display:block;font-size:27vw;line-height:.82;top:72px;left:4vw}.say{font-size:12.4vw;top:70px}.say span,.say span:first-child{display:block;text-align:center}#mo,.sg nav a{font-size:16px}.sg nav{gap:0 18px}}
 @media(min-width:561px) and (max-width:760px){h1{display:flex;font-size:15.4vw;line-height:.95}.say{font-size:9vw}.say span,.say span:first-child{display:flex}.say span:first-child{justify-content:center}.sg{--bar:140px;--ph:min(56svh,70vw)}}
-@media(max-width:480px){.sg nav{gap:0 14px}#mo span{display:none}}
+@media(max-width:480px){.sg nav{gap:0 14px;flex-wrap:nowrap}#mo span{display:none}}@media(max-width:380px){.sg nav{gap:0 11px}#mo,.sg nav a{font-size:15px}}
 .calm .hero{height:auto}.calm .sg{position:relative}.calm .say{display:none}
 .mq{background:#111;color:#fff;overflow:clip;padding:18px 0;border-top:0}.mq div{display:flex;width:max-content;animation:mq 38s linear infinite}
 .mq span{transform:skewX(var(--sk,0deg));font-weight:800;font-size:clamp(26px,3.6vw,44px);letter-spacing:-.022em;white-space:nowrap;display:flex;align-items:center}.mq span::after{content:"";width:.5em;height:.5em;margin:0 .6em;background:var(--q);border-radius:var(--rr,50%);animation:sp 7s linear infinite}
@@ -140,7 +140,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 @media(max-width:640px){.job{grid-template-columns:minmax(0,1fr)}}
 </style>
 <style>
-.exp .in{position:relative}.xg{display:grid;grid-template-columns:minmax(0,1fr) clamp(340px,27vw,480px);gap:0 clamp(24px,4vw,64px)}
+.exp{overflow-x:clip}.exp .in{position:relative}.xg{display:grid;grid-template-columns:minmax(0,1fr) clamp(340px,27vw,480px);gap:0 clamp(24px,4vw,64px)}
 #bd{position:sticky;top:0;height:100svh;min-height:560px;z-index:5;align-self:start;margin-top:clamp(-150px,-9vw,-90px)}
 #bd svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}#bd path{fill:none;stroke-linecap:butt;stroke-linejoin:round}#bd text{font:700 11px "DM Sans",system-ui,sans-serif;fill:#111}
 #cd{position:absolute;left:0;top:0;width:232px;height:344px;margin-left:-116px;transform-origin:116px 0;padding:0;border:0;background:none;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;perspective:900px;color:#111;text-align:left;font:15px/1.35 "DM Sans",system-ui,sans-serif}#cd:active{cursor:grabbing}
@@ -186,7 +186,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 .pk button{min-height:46px;padding:0 18px;border-radius:12px;border:2px solid #ffffff4d;background:none;color:#fff;font:700 16px/1 "DM Sans",system-ui,sans-serif;cursor:pointer;transition:background-color .2s,color .2s,border-color .2s}.pk button:hover{border-color:#fff}.pk button[aria-pressed=true]{background:var(--b);border-color:var(--b);color:#111}
 #msg{background:#fff;color:#111;border-radius:16px 16px 16px 4px;padding:18px 20px;margin:20px 0;font-size:17px;line-height:1.5;min-height:8.6em;white-space:pre-line}#msg mark{background:var(--b);color:inherit;border-radius:5px;padding:1px 5px;box-decoration-break:clone;-webkit-box-decoration-break:clone}#msg.pop{animation:pop .28s ease-out}@keyframes pop{from{transform:translateY(6px)}}
 .calm #msg.pop{animation:none}
-.mail{display:inline-block;font-weight:700;font-size:clamp(21px,3.4vw,38px);letter-spacing:-.025em;margin:clamp(28px,4vw,48px) 0 20px;text-underline-offset:6px;text-decoration-thickness:2px;overflow-wrap:anywhere}
+.mail{display:inline-block;padding:8px 0;font-weight:700;font-size:clamp(21px,3.4vw,38px);letter-spacing:-.025em;margin:clamp(28px,4vw,48px) 0 20px;text-underline-offset:6px;text-decoration-thickness:2px;overflow-wrap:anywhere}
 .ft{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:clamp(36px,5vw,64px);border-top:1px solid #ffffff47;padding-top:14px}.ft>*{display:flex;align-items:center;min-height:44px}.ft span{margin-right:auto}
 </style>
 <footer class="band ct" id="contact" style="padding-bottom:28px"><div class="in">
@@ -264,11 +264,11 @@ if(fine&&!calm)all.forEach(b=>{const q=b.querySelector('button');b.onpointermove
 const dock=$('dock'),secs=['work','skills','experience','contact'].map($);
 let dy=scrollY,upw=false;const doc=()=>{const m=innerHeight*.5,d=scrollY-dy;if(Math.abs(d)>6){upw=d<0;dy=scrollY}const cur=secs.filter(e=>e.getBoundingClientRect().top<m).pop();dock.classList.toggle('in',secs[0].getBoundingClientRect().top<m&&secs[3].getBoundingClientRect().top>innerHeight&&upw);[...dock.children].forEach(a=>cur&&a.hash==='#'+cur.id?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};addEventListener('scroll',doc,{passive:true});doc();
 // work badge on a lanyard: a small rope simulation
-{const bd=$('bd'),cd=$('cd'),ci=$('ci'),jobs=[...document.querySelectorAll('.xg .job')],J=[['Riseup Labs','Assistant Manager, Brand & Communication','2026 to now','#c4f5cd','badge-riseup.jpg?2'],['Musemind','Brand Content Executive','2024 to 2026','#d8ccff','badge-musemind.jpg?2'],['Pencil Box','Operation Manager','2021 to 2024','#ffc4e1','badge-pencilbox.jpg?2'],['Team Pritom','Talent Manager','2022 to 2024','#dcdcd6','badge-pritom.jpg?2']];
+{const bd=$('bd'),cd=$('cd'),ci=$('ci'),jobs=[...document.querySelectorAll('.xg .job')],J=[['Riseup Labs','Assistant Manager, Brand & Communication','2026 to now','#c4f5cd','badge-riseup.jpg?2'],['Musemind','Brand Content Executive','2024 to 2026','#d8ccff','badge-musemind.jpg?2'],['Pencil Box','Operation Manager','2021 to 2024','#ffc4e1','badge-pencilbox.jpg?2'],['Team Pritom','Talent Manager','2022 to 2024','#dcdcd6','badge-pritom.jpg?3']];
 J.forEach(j=>new Image().src=j[4]);const N=7,H=316,P=Array.from({length:N+1},()=>({x:0,y:0,a:0,b:0}));let jn=-1,vis=false,hold=null,moved=0,lt=0,acc=0,wind=0;
 $('cb').lastElementChild.innerHTML=[9,16,24,13,20,26,11,18,8,22,14].map(h=>`<u style="height:${h}px"></u>`).join('');
 const fill=n=>{const j=J[n];$('cc').textContent=j[0];$('cr').textContent=j[1];$('cy').textContent=j[2];$('cp').style.background=j[3];$('cp').firstElementChild.src=j[4];$('st').style.stroke=j[3]};
-const job=n=>{if(n===jn)return;const first=jn<0;jn=n;if(first||calm)return fill(n);ci.classList.remove('fl');void ci.offsetWidth;ci.classList.add('fl');setTimeout(()=>fill(n),240);P[N].a-=(n%2?1:-1)*9};
+const job=n=>{if(n===jn)return;const first=jn<0;jn=n;if(first||calm)return fill(n);ci.classList.remove('fl');void ci.offsetWidth;ci.classList.add('fl');setTimeout(()=>fill(n),240);P[N].a-=(n%2?1:-1)*5};
 const seg=()=>(bd.offsetHeight*(bd.offsetHeight>520?.25:.13)+30)/(N-1);
 const rest=()=>{const x=bd.offsetWidth/2,s=seg();P.forEach((p,i)=>{p.x=p.a=x;p.y=p.b=i<N?-30+i*s:-30+(N-1)*s+H})};
 const link=(p,q,d,wp,wq)=>{const dx=q.x-p.x,dy=q.y-p.y,l=Math.hypot(dx,dy)||1,k=(l-d)/l/(wp+wq);p.x+=dx*k*wp;p.y+=dy*k*wp;q.x-=dx*k*wq;q.y-=dy*k*wq};
@@ -282,7 +282,7 @@ cd.onpointerdown=e=>{if(calm)return;const[x,y]=at(e),c=P[N-1],b=P[N];hold={x,y,t
 cd.onpointermove=e=>{if(!hold)return;const[x,y]=at(e);moved+=Math.abs(x-hold.x)+Math.abs(y-hold.y);hold.x=x;hold.y=y};cd.onpointerup=cd.onpointercancel=()=>hold=null;
 cd.onclick=()=>{if(moved<8)job((jn+1)%4);moved=0};
 rest();job(0);paint();document.fonts.ready.then(()=>{if(!vis){rest();paint()}});addEventListener('resize',()=>{rest();paint()});
-new IntersectionObserver(([e])=>{const w=vis;vis=e.isIntersecting&&!calm;if(vis&&!w){rest();P.forEach((p,i)=>{p.x+=i*16;p.a=p.x});lt=performance.now();requestAnimationFrame(loop)}}).observe(bd);
+new IntersectionObserver(([e])=>{const w=vis;vis=e.isIntersecting&&!calm;if(vis&&!w){rest();P.forEach((p,i)=>{p.x+=i*16;p.a=p.x});lt=performance.now();requestAnimationFrame(loop)}else if(!vis&&w){hold=null;rest();paint()}}).observe(bd);
 let sj=0;addEventListener('scroll',()=>{if(innerWidth<1000)return;const m=innerHeight*.5,k=Math.max(0,jobs.filter(j=>j.getBoundingClientRect().top<m).length-1);if(k!==sj){sj=k;job(k)}},{passive:true})}
 // pointer with a name tag
 if(fine&&!calm){const cu=document.createElement('div');cu.id='cu';cu.setAttribute('aria-hidden','true');cu.innerHTML='<svg width="26" height="28" viewBox="0 0 26 28"><path d="M2 2L23.5 11.2L13.6 14.4L9 24.5Z" fill="#111" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/></svg><b style="opacity:0">You</b>';document.body.append(cu);const tg=cu.lastChild;let mx=0,my=0,x=0,y=0,on=false,first=true,lab='You';
