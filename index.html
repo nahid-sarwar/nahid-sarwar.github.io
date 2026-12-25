@@ -100,6 +100,26 @@ h1 .w{display:block;white-space:nowrap;will-change:transform}h1 .c{display:inlin
 </div></section>
 
 <style>
+.ab{background:var(--soft)}.ab .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,6vw,96px);align-items:center}
+.ab h2{font-size:clamp(36px,5.2vw,68px);line-height:1;letter-spacing:-.025em}.ab p{margin-top:20px;max-width:32em}.ab .bigp{font-size:clamp(19px,1.7vw,23px);line-height:1.4;font-weight:500}.ab .m{color:var(--mute)}
+.lw{perspective:1200px;max-width:540px;width:100%;margin:auto}
+#ln{position:relative;aspect-ratio:1/1.06;border-radius:32px;overflow:hidden;background:#fff;box-shadow:0 30px 60px #00000024;touch-action:pan-y;transition:transform .4s cubic-bezier(.2,.8,.3,1);transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+#ln::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 88%,#ffc4e1b0,#ffc4e100 52%)}
+#ln .l{position:absolute;inset:0}#ln .l>*{position:absolute;left:50%;bottom:0;width:88%;height:auto;transform:translateX(-50%);overflow:visible;pointer-events:none;user-select:none}
+#lx{background:radial-gradient(#ffffff26 2px,#fff0 2.6px) 0 0/16px 16px,#17171b;clip-path:circle(0 at 50% 40%)}
+#lr{position:absolute;left:0;top:0;border-radius:50%;pointer-events:none;border:3px solid #111;box-shadow:0 0 0 2px #fff,0 8px 30px #0000004d}
+.hw rect{transform-box:fill-box;transform-origin:50% 50%;animation:hw 1.1s calc(var(--i,3)*-.17s) ease-in-out infinite alternate}@keyframes hw{from{transform:scaleY(.35)}to{transform:scaleY(1.12)}}
+.lw figcaption{text-align:center;margin-top:14px;font-size:15px;color:var(--mute)}
+#cu{position:fixed;z-index:999;left:-22px;top:-22px;width:44px;height:44px;border-radius:50%;border:2px solid #fff;mix-blend-mode:difference;pointer-events:none;opacity:0;transition:opacity .25s}#cu::before{content:"";position:absolute;inset:0;border-radius:50%;background:#fff;transform:scale(0);transition:transform .25s}#cu.big::before{transform:scale(.999)}#cu.big{opacity:.9!important}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}.lenis.lenis-stopped{overflow:clip}
+@media(max-width:760px){.ab .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band ab" id="about"><div class="in">
+<figure class="lw"><div id="ln"><div class="l"><img src="nahid.webp" width="1033" height="1051" alt="Nahid Sarwar in glasses and a black turtleneck" draggable="false"></div><div class="l" id="lx"><svg id="hs" viewBox="0 0 1033 1051" aria-hidden="true"><defs><radialGradient id="ga" cx=".36" cy=".3" r=".85"><stop offset="0" stop-color="#e2d8ff"/><stop offset=".45" stop-color="#b9a4f6"/><stop offset="1" stop-color="#7a60cf"/></radialGradient><linearGradient id="gb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c3b1fa"/><stop offset=".55" stop-color="#9b83e6"/><stop offset="1" stop-color="#5f47b3"/></linearGradient><linearGradient id="gc" x1="0" y1="0" x2="1" y2=".6"><stop offset="0" stop-color="#7f66d6"/><stop offset="1" stop-color="#443091"/></linearGradient><clipPath id="hv"><path d="M322 298Q515 256 708 298Q726 352 702 408Q515 446 328 408Q304 352 322 298Z"/></clipPath><clipPath id="ht"><path d="M0 1051V905C22 832 62 786 118 762L352 676Q515 800 694 682L928 756C990 776 1022 806 1033 836V1051Z"/></clipPath></defs><path d="M0 1051V905C22 832 62 786 118 762L352 676Q515 800 694 682L928 756C990 776 1022 806 1033 836V1051Z" fill="url(#gb)"/><g clip-path="url(#ht)"><path d="M700 690C800 760 830 900 822 1051H1033V740Z" fill="#4a3599" opacity=".5"/><path d="M118 762C190 800 222 900 226 1051H-10V760Z" fill="#c4f5cd"/><path d="M928 756C850 800 822 900 818 1051H1040V756Z" fill="#8fd6a4"/><path d="M118 762C190 800 222 900 226 1051M928 756C850 800 822 900 818 1051M352 690C330 800 330 940 344 1051M694 694C712 800 712 940 700 1051" fill="none" stroke="#2f2070" stroke-width="5"/><path d="M60 830C90 850 120 860 160 860M40 930C90 950 140 955 190 945M985 830C950 850 910 860 880 860M1010 930C950 950 900 955 850 945" fill="none" stroke="#2f2070" stroke-width="3" opacity=".5"/></g><path d="M412 826H622Q656 826 656 860V930Q656 964 622 964H500L452 1006V964H412Q378 964 378 930V860Q378 826 412 826Z" fill="#c4f5cd" stroke="#1d1449" stroke-width="7" stroke-linejoin="round"/><g class="hw" fill="#1d1449"><rect x="420" y="878" width="14" height="34" rx="7"/><rect x="446" y="862" width="14" height="66" rx="7"/><rect x="472" y="872" width="14" height="46" rx="7"/><rect x="498" y="850" width="14" height="90" rx="7"/><rect x="524" y="864" width="14" height="62" rx="7"/><rect x="550" y="854" width="14" height="82" rx="7"/><rect x="576" y="872" width="14" height="46" rx="7"/><rect x="602" y="880" width="14" height="30" rx="7"/></g><path d="M378 552C372 610 356 660 336 692Q515 822 712 696C692 660 690 610 686 548Z" fill="url(#gc)"/><path d="M371 612Q515 726 692 606M360 650Q515 770 700 648" fill="none" stroke="#2f2070" stroke-width="5"/><path d="M286 340C262 70 392 -22 515 -22S768 70 744 340" fill="none" stroke="#ffc4e1" stroke-width="30"/><path d="M296 200C316 60 410 -8 515 -10" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M515 14C646 10 752 96 752 262C752 330 742 392 722 440C704 524 628 640 515 642C402 640 326 524 308 440C288 392 278 330 278 262C278 96 384 18 515 14Z" fill="url(#ga)"/><path d="M722 440C704 524 628 640 515 642C470 641 430 622 398 592C520 610 640 540 690 410C704 370 712 300 706 240C740 190 752 230 752 262C752 330 742 392 722 440Z" fill="#4a3599" opacity=".42"/><path d="M282 262C262 120 376 10 540 10C668 12 758 108 750 262C730 214 692 178 628 166C566 104 430 138 356 194C324 218 300 236 282 262Z" fill="url(#gc)"/><path d="M330 190C400 90 520 60 640 96M380 150C450 90 560 84 660 134M520 40C620 44 700 100 728 190" fill="none" stroke="#a48df0" stroke-width="7" stroke-linecap="round" opacity=".75"/><path d="M515 146V262M515 440V640M322 300C312 260 312 236 320 212M708 300C718 264 718 236 712 206M334 410C360 470 420 510 515 512S672 470 698 410M392 494C400 548 430 596 470 628M640 494C632 548 602 596 560 628" fill="none" stroke="#3b2a86" stroke-width="5" stroke-linecap="round"/><path d="M322 298Q515 256 708 298Q726 352 702 408Q515 446 328 408Q304 352 322 298Z" fill="#111116" stroke="#c4f5cd" stroke-width="9"/><g clip-path="url(#hv)"><g class="hw" fill="#c4f5cd"><rect x="338" y="339" width="9" height="26" rx="4.5" style="--i:0"/><rect x="355" y="326" width="9" height="53" rx="4.5" style="--i:1"/><rect x="372" y="327" width="9" height="49" rx="4.5" style="--i:2"/><rect x="390" y="345" width="9" height="15" rx="4.5" style="--i:3"/><rect x="407" y="326" width="9" height="53" rx="4.5" style="--i:4"/><rect x="424" y="318" width="9" height="68" rx="4.5" style="--i:5"/><rect x="441" y="331" width="9" height="42" rx="4.5" style="--i:6"/><rect x="458" y="332" width="9" height="40" rx="4.5" style="--i:7"/><rect x="476" y="313" width="9" height="78" rx="4.5" style="--i:8"/><rect x="493" y="317" width="9" height="71" rx="4.5" style="--i:9"/><rect x="510" y="342" width="9" height="20" rx="4.5" style="--i:10"/><rect x="527" y="318" width="9" height="69" rx="4.5" style="--i:11"/><rect x="544" y="312" width="9" height="79" rx="4.5" style="--i:12"/><rect x="562" y="330" width="9" height="43" rx="4.5" style="--i:13"/><rect x="579" y="332" width="9" height="39" rx="4.5" style="--i:14"/><rect x="596" y="318" width="9" height="68" rx="4.5" style="--i:15"/><rect x="613" y="325" width="9" height="55" rx="4.5" style="--i:16"/><rect x="630" y="345" width="9" height="13" rx="4.5" style="--i:17"/><rect x="648" y="328" width="9" height="48" rx="4.5" style="--i:18"/><rect x="665" y="325" width="9" height="53" rx="4.5" style="--i:19"/><rect x="682" y="338" width="9" height="28" rx="4.5" style="--i:20"/></g><path d="M330 270L470 260L390 440L300 440Z" fill="#fff" opacity=".1"/></g><g><ellipse cx="276" cy="362" rx="40" ry="80" fill="#40404b"/><ellipse cx="268" cy="362" rx="24" ry="56" fill="#ffc4e1"/><ellipse cx="266" cy="362" rx="11" ry="28" fill="#17171b"/><ellipse cx="754" cy="362" rx="40" ry="80" fill="#40404b"/><ellipse cx="763" cy="362" rx="22" ry="54" fill="#e79bc2"/><ellipse cx="766" cy="362" rx="10" ry="27" fill="#17171b"/></g><path d="M264 436C262 552 330 622 432 594" fill="none" stroke="#ffc4e1" stroke-width="13" stroke-linecap="round"/><ellipse cx="452" cy="586" rx="38" ry="25" transform="rotate(-18 452 586)" fill="#2a2a33"/><path d="M430 578Q450 562 474 568" fill="none" stroke="#7a7a85" stroke-width="6" stroke-linecap="round"/></svg></div><div id="lr"></div></div><figcaption id="lc">Move across the photo to meet my other side</figcaption></figure>
+<div><h2>Quiet guy. Loud brands.</h2><p class="bigp">I’m Nahid, a brand and communication person in Dhaka. I help companies find their voice, then I step up and use it.</p><p class="m">I studied English, then managed clients and talent before moving into brand content. At Musemind I worked on the brand’s voice and ran LinkedIn for its CEO and COO. Now I’m Assistant Manager, Brand &amp; Communication at Riseup Labs.</p></div>
+</div></section>
+
+<style>
 #skills{padding:0;position:relative}.run{height:480svh}
 .pin{position:sticky;top:0;height:100svh;min-height:520px;overflow:clip;padding:0 max(5vw,20px)}
 .pin .in{height:100%;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:0 clamp(24px,5vw,80px);align-items:center}
@@ -210,6 +230,7 @@ h1 .w{display:block;white-space:nowrap;will-change:transform}h1 .c{display:inlin
 <div class="ft"><span>Nahid Sarwar, Dhaka, Bangladesh</span><a href="https://www.instagram.com/__awkwardcookie">Instagram</a><a href="https://www.facebook.com/nahid.sarwar3">Facebook</a><a href="#top">Back to top</a></div>
 </div></footer>
 
+<script src="lenis.min.js"></script>
 <script>{
 const R=[
 [4,"#1b2a28","What good UX really does","A presenter-led explainer, using an energy dashboard and an EV interface as examples."],
@@ -228,6 +249,9 @@ const c=document.getElementById('copy');
 c.onclick=async()=>{try{await navigator.clipboard.writeText('nsarwar221@gmail.com');c.textContent='Copied'}catch{getSelection().selectAllChildren(document.getElementById('mail'));c.textContent='Selected, now copy it'}setTimeout(()=>c.textContent='Copy email address',2500)};
 
 const root=document.documentElement,calm=matchMedia('(prefers-reduced-motion:reduce)').matches,fine=matchMedia('(hover:hover)').matches,seen=new Set();let off=calm;
+// gliding wheel scroll
+const glide=!calm&&fine&&self.Lenis?new Lenis({lerp:.085,wheelMultiplier:.95,anchors:true}):null;if(glide){const f=t=>{glide.raf(t);requestAnimationFrame(f)};requestAnimationFrame(f)}
+const scrollY_=y=>glide?glide.scrollTo(y,{duration:1.3}):scrollTo({top:y,behavior:calm?'auto':'smooth'});
 const run=v=>{v.muted=true;!off&&seen.has(v)?v.play().catch(()=>{}):v.pause()};
 
 // 3D ring of reels around the portrait
@@ -252,7 +276,7 @@ function spin(t){if(!live)return;const dt=Math.min(50,t-last);last=t;if(!grab){v
 sg.onpointerdown=e=>{if(e.target.closest('a,button'))return;grab=e.clientX;moved=0};
 addEventListener('pointermove',e=>{if(grab===null)return;const d=e.clientX-grab;grab=e.clientX;moved+=Math.abs(d);vel=d*.0045;ang+=vel});
 for(const n of['pointerup','pointercancel'])addEventListener(n,()=>grab=null);
-sg.onclick=e=>{const o=e.target.closest('.orb');if(!o||moved>8)return;const c=document.querySelector(`#work [data-n="${o.dataset.n}"]`);c.scrollIntoView({block:'center',behavior:calm?'auto':'smooth'});c.querySelector('button').click()};
+sg.onclick=e=>{const o=e.target.closest('.orb');if(!o||moved>8)return;const c=document.querySelector(`#work [data-n="${o.dataset.n}"]`);scrollY_(c.getBoundingClientRect().top+scrollY-Math.max(20,(innerHeight-c.offsetHeight)/2));c.querySelector('button').click()};
 const mo=document.getElementById('mo');if(calm)mo.hidden=true;
 mo.onclick=()=>{off=!off;root.classList.toggle('still',off);mo.firstChild.data=off?'Play':'Pause';lp.forEach(run);if(!off)requestAnimationFrame(wave)};
 // name: letters drop in, then react to the pointer
@@ -277,7 +301,7 @@ const set=i=>{if(i===cur)return;cur=i;lis.forEach((l,k)=>{l.classList.toggle('a'
 const show=(o,f)=>{$('stp').style.transform=`translateY(${-o*25}%)`;dv.style.setProperty('--rz',(Math.sin((o%1)*Math.PI)*-5).toFixed(2)+'deg');bars.forEach((b,k)=>b.style.setProperty('--f',k<cur?1:k===cur?f:0))};
 const room=()=>$('run').offsetHeight-pin.offsetHeight;
 const upd=()=>{const r=room(),p=Math.min(.9999,Math.max(0,-sec.getBoundingClientRect().top/r)),s=p*4,i=Math.floor(s),f=s-i,o=i+(i<3?ease(.7,1,f):0);set(Math.min(3,Math.round(o)));show(o,Math.min(1,f/.85+.05))};
-lis.forEach((l,i)=>l.firstChild.onclick=()=>{if(calm){set(i);show(i,1)}else scrollTo({top:sec.offsetTop+room()*(i+.3)/4,behavior:'smooth'})});
+lis.forEach((l,i)=>l.firstChild.onclick=()=>{if(calm){set(i);show(i,1)}else scrollY_(sec.offsetTop+room()*(i+.3)/4)});
 if(calm){set(0);show(0,1)}else{addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd()}
 new IntersectionObserver(([e])=>{vis=e.isIntersecting;cam_()}).observe(pin);mo.addEventListener('click',cam_);
 setInterval(()=>{if(off||!vis)return;if(cur===0&&!touched)tone((tn+1)%3)},2600);setInterval(()=>{const t=Math.floor(cam.currentTime*24);$('tc').textContent=String(Math.floor(t/24)).padStart(2,'0')+':'+String(t%24).padStart(2,'0')},90);
@@ -303,6 +327,20 @@ cd.onclick=()=>{if(moved<8)job((jn+1)%4);moved=0};
 rest();job(0);paint();document.fonts.ready.then(()=>{if(!vis){rest();paint()}});addEventListener('resize',()=>{rest();paint()});
 new IntersectionObserver(([e])=>{const w=vis;vis=e.isIntersecting&&!calm;if(vis&&!w){rest();P.forEach((p,i)=>{p.x+=i*16;p.a=p.x});lt=performance.now();requestAnimationFrame(loop)}}).observe(bd);
 let sj=0;addEventListener('scroll',()=>{if(innerWidth<1000)return;const m=innerHeight*.5,k=Math.max(0,jobs.filter(j=>j.getBoundingClientRect().top<m).length-1);if(k!==sj){sj=k;job(k)}},{passive:true})}
+// photo lens: the hero behind the turtleneck
+{const ln=$('ln'),lx=$('lx'),lr=$('lr'),L={x:.5,y:.36,r:0,vx:0,vy:0};let to=null,vis=false,last=0,idle=0;
+if(!fine)$('lc').textContent='Drag across the photo to meet my other side';
+const put=()=>{const w=ln.offsetWidth,h=ln.offsetHeight,x=L.x*w,y=L.y*h,r=L.r*w;lx.style.clipPath=`circle(${r.toFixed(1)}px at ${x.toFixed(1)}px ${y.toFixed(1)}px)`;lr.style.width=lr.style.height=2*r+'px';lr.style.transform=`translate(${(x-r).toFixed(1)}px,${(y-r).toFixed(1)}px)`;lr.style.opacity=r>3?1:0};
+const at=e=>{const b=ln.getBoundingClientRect();to=[(e.clientX-b.x)/b.width,(e.clientY-b.y)/b.height];if(fine&&!off){ln.style.setProperty('--ry',((to[0]-.5)*9).toFixed(1)+'deg');ln.style.setProperty('--rx',((.5-to[1])*9).toFixed(1)+'deg')}if(calm){L.x=to[0];L.y=to[1];L.r=.24;put()}};
+ln.onpointermove=ln.onpointerdown=at;ln.onpointerleave=ln.onpointercancel=()=>{to=null;idle=performance.now()+700;ln.style.setProperty('--rx','0deg');ln.style.setProperty('--ry','0deg')};
+const tick=t=>{if(!vis)return;let x,y,r=.255;if(to)[x,y]=to;else if(off){r=.2;x=.5;y=.36}else{const a=t/1500;x=.5+.23*Math.sin(a);y=.4+.17*Math.sin(a*1.7+1);r=t>idle?.19:0}
+L.vx=(L.vx+(x-L.x)*.09)*.74;L.vy=(L.vy+(y-L.y)*.09)*.74;L.x+=L.vx;L.y+=L.vy;L.r+=(r-L.r)*.11;put();requestAnimationFrame(tick)};
+if(calm){L.r=.2;put()}else new IntersectionObserver(([e])=>{const w=vis;vis=e.isIntersecting;if(vis&&!w)requestAnimationFrame(tick)}).observe(ln)}
+// ring that trails the cursor
+if(fine&&!calm){const cu=document.createElement('div');cu.id='cu';document.body.append(cu);let mx=0,my=0,x=0,y=0,s=1,ts=1,on=false,first=true;
+addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;mx=e.clientX;my=e.clientY;if(first){x=mx;y=my;first=false}const h=e.target.closest?.('a,button,.orb'),lens=e.target.closest?.('#ln,.v,.sc');ts=lens||off?0:h?1.25:.72;cu.style.opacity=lens||off?0:1;cu.classList.toggle('big',!!h&&!lens&&!e.target.closest('#cd,.orb'));if(!on){on=true;requestAnimationFrame(mv)}},{passive:true});
+document.documentElement.addEventListener('pointerleave',()=>cu.style.opacity=0);
+const mv=()=>{x+=(mx-x)*.16;y+=(my-y)*.16;s+=(ts-s)*.18;cu.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px) scale(${s.toFixed(3)})`;if(Math.abs(mx-x)+Math.abs(my-y)>.2||Math.abs(ts-s)>.005)requestAnimationFrame(mv);else on=false}}
 // ticker leans with scroll speed
 const mq=document.querySelector('.mq'),band=mq.firstElementChild;let sy=scrollY,sk=0,tick=0;
 if(!calm)addEventListener('scroll',()=>{if(tick||off)return;tick=1;const go=()=>{const d=scrollY-sy;sy=scrollY;sk+=(Math.max(-16,Math.min(16,d*.35))-sk)*.2;mq.style.setProperty('--sk',sk.toFixed(2)+'deg');if(Math.abs(sk)>.05||d)requestAnimationFrame(go);else tick=0};requestAnimationFrame(go)},{passive:true});
